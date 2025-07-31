@@ -1,0 +1,77 @@
+idx	group	ssp	accession	geneID	name	gbs.sample.id	status 1	status 2	color	country_of_origin	latitude	longitude	adm_col_Milner2019	adm_q	orange_subpop	row_type	annual_growth_habit	awn_roughness	glume_color	grain_hull	remark
+61	Kaz Sato selection	vulgare	Aizu 6	AIZU_6			cultivated	cultivar	red	JPN											
+1	pangenome_V1	vulgare	BCC_1382	GOLDEN_PROMISE	Golden Promise	BRIDGE_BCC_1382	cultivated	cultivar	red	GBR			red	0.736967		2-rowed	spring			hulled	
+3	pangenome_V1	vulgare	BCC_906	MOREX	Morex	BRIDGE_BCC_906	cultivated	cultivar	red	USA			darkred	0.878059		6-rowed	spring	smooth		hulled	
+73	Mutant parents	vulgare	Bonus	BONUS			cultivated	cultivar	red	SWE						2-rowed	spring				
+75	Mutant parents	vulgare	Bowman	BOWMAN			cultivated	cultivar	red	USA						2-rowed	spring				
+64	Dragan Perovic	vulgare	Chikurin Ibaraki 1	CHIKURIN_IBARAKI			cultivated	cultivar	red	JPN						6-rowed					
+74	Mutant parents	vulgare	Foma	FOMA			cultivated	cultivar	red	SWE						2-rowed	spring				
+60	Kaz Sato selection	vulgare	Golden Melon	GOLDEN_MELON			cultivated	cultivar	red	JPN											
+19	pangenome_V1	vulgare	Hockett	HOCKETT		Sample_Hockett	cultivated	cultivar	red	USA			red			2-rowed	spring				
+63	Dragan Perovic	vulgare	HOR 4224	HOR_4224	Hordeum vulgare	BRIDGE_HOR_4224	cultivated	cultivar	red	JPN			darkred	0.384441		6-rowed	winter	rough	yellow	hulled	
+5	pangenome_V1	vulgare	HOR_10596	IGRI	Igri	BRIDGE_HOR_10596	cultivated	cultivar	red	DEU			yellow	0.599083		2-rowed	winter	rough	yellow	hulled	
+6	pangenome_V1	vulgare	HOR_12046	AKASHINRIKI	Akashinriki	BRIDGE_HOR_12046	cultivated	cultivar	red	JPN			blue	0.910018		6-rowed	winter	rough	yellow	naked	
+7	pangenome_V1	vulgare	HOR_13170	BARKE	Barke	BRIDGE_HOR_13170	cultivated	cultivar	red	DEU			red	0.877477		2-rowed	spring	rough	yellow	hulled	
+42	Diverse	vulgare	HOR_2180	HOR_2180	Masovia Kleine Vierzeilige	BRIDGE_HOR_2180	cultivated	cultivar	red	CSK			darkred	0.978078		6-rowed	spring	rough	yellow	hulled	
+11	pangenome_V1	vulgare	HOR_3081	HOR_3081	Slaski II	BRIDGE_HOR_3081	cultivated	cultivar	red	POL			yellow	0.999888		6-rowed	winter	rough	yellow	hulled	
+76	Chengdao Li	vulgare	Maximus	MAXIMUS			cultivated	cultivar	red	AUS						2-rowed	spring				
+18	pangenome_V1	vulgare	SFR85-014 (RGT Planet)	RGT_PLANET		P0980	cultivated	cultivar	red	DEU			red			2-rowed	spring				RGT Planet is a released variety in many countries, Germany (DEU) is one of them.
+72	Thomas Schmutzer	agriocrithon	HID380	HID380	FT388		feral	feral	purple	CHN	39.9	116.39				6-rowed	winter			hulled	
+62	Kaz Sato selection	vulgare	10TJ18	10TJ18			cultivated	landrace	blue	TJK											
+2	pangenome_V1	vulgare	BCC_747 (OUN333)	OUN333	Chame  1	BRIDGE_BCC_747	cultivated	landrace	blue	NPL			black	0.99989		intermedium	intermediate			hulled	
+34	Mediterranean	vulgare	HOR_10096	HOR_10096		BRIDGE_HOR_10096	cultivated	landrace	blue	LBY			purple	0.991426		6-rowed	spring	rough	yellow	hulled	
+4	pangenome_V1	vulgare	HOR_10350	HOR_10350		BRIDGE_HOR_10350	cultivated	landrace	blue	ETH			cyan	0.957085		6-rowed	spring			hulled	
+26	Near East	vulgare	HOR_10892	HOR_10892		BRIDGE_HOR_10892	cultivated	landrace	blue	GEO	42.40806	45.71972	orange	0.90336	pop4	2-rowed	spring	rough	yellow	hulled	
+35	Mediterranean	vulgare	HOR_1168	HOR_1168		BRIDGE_HOR_1168	cultivated	landrace	blue	GRC	37.85	22.41639	purple	0.969936		6-rowed	spring				
+43	Diverse	vulgare	HOR_12184	HOR_12184		BRIDGE_HOR_12184	cultivated	landrace	blue	CHE			green	0.94402		2-rowed	winter	rough	yellow	hulled	Green cluster is abundant in Switzerland and Turkey
+45	Diverse	vulgare	HOR_13594	HOR_13594	SHAIR	BRIDGE_HOR_13594	cultivated	landrace	blue	YEM			cyan	0.452418		deficiens	spring	rough	yellow	hulled	
+41	Diverse	vulgare	HOR_13663	HOR_13663	AKYUEREK 087	BRIDGE_HOR_13663	cultivated	landrace	blue	TUR			yellow	0.907994			winter	rough	yellow	hulled	
+8	pangenome_V1	vulgare	HOR_13821	HOR_13821	ESKISHEHIR	BRIDGE_HOR_13821	cultivated	landrace	blue	TUR			darkgreen	0.99989		2-rowed	spring	rough	black	hulled	
+9	pangenome_V1	vulgare	HOR_13942	HOR_13942	BAEZA	BRIDGE_HOR_13942	cultivated	landrace	blue	ESP			purple	0.99898		6-rowed	spring	rough	yellow	hulled	
+39	Diverse	vulgare	HOR_14061	HOR_14061	TSCHANKIRI	BRIDGE_HOR_14061	cultivated	landrace	blue	TUR			green	0.80912		2-rowed	spring	rough	yellow	hulled	Green cluster is abundant in Switzerland and Turkey
+21	Near East	vulgare	HOR_14121	HOR_14121	ICARDA 15 E	BRIDGE_HOR_14121	cultivated	landrace	blue	SYR	36.4	39.28333	orange	0.934236	pop1	2-rowed	spring	smooth	grey	hulled	
+30	Near East	vulgare	HOR_14273	HOR_14273	RUSSISCHE GLATTE SCHWARZE	BRIDGE_HOR_14273	cultivated	landrace	blue	SUN			orange	0.386865	pop7		spring	smooth	black	hulled	Name matches BRIDGE phenotyping
+33	Near East	vulgare	HOR_1702	HOR_1702		BRIDGE_HOR_1702	cultivated	landrace	blue	AFG			orange	0.475228	pop8	6-rowed	spring				
+31	Near East	vulgare	HOR_18321	HOR_18321		BRIDGE_HOR_18321	cultivated	landrace	blue	AFG			orange	0.812238	pop8		spring	rough	yellow	hulled	
+38	Diverse	vulgare	HOR_19184	HOR_19184	ASARCHET	BRIDGE_HOR_19184	cultivated	landrace	blue	IND			black	0.998118			spring	rough	yellow	hulled	
+24	Near East	vulgare	HOR_21256	HOR_21256		BRIDGE_HOR_21256	cultivated	landrace	blue				orange		pop2		spring				
+25	Near East	vulgare	HOR_21322	HOR_21322		BRIDGE_HOR_21322	cultivated	landrace	blue	IRN			orange		pop3		spring				
+23	Near East	vulgare	HOR_21595	HOR_21595	ICARDA 33 E	BRIDGE_HOR_21595	cultivated	landrace	blue	SYR			orange	0.74959	pop2		spring				
+10	pangenome_V1	vulgare	HOR_21599	HOR_21599	ICARDA 64 SP, P	BRIDGE_HOR_21599	cultivated	landrace	blue	SYR			orange	0.864841	admixed	2-rowed	winter	smooth	yellow	hulled	
+27	Near East	vulgare	HOR_2779	HOR_2779		BRIDGE_HOR_2779	cultivated	landrace	blue	IRN	37.63333	47.8	orange	0.550007	pop5	2-rowed	spring				
+22	Near East	vulgare	HOR_2830	HOR_2830		BRIDGE_HOR_2830	cultivated	landrace	blue	IRN	34.58333	48.81667	orange	0.811511	pop1	2-rowed	spring				
+12	pangenome_V1	vulgare	HOR_3365	HOR_3365		BRIDGE_HOR_3365	cultivated	landrace	blue	RUS			orange	0.87829	pop6	6-rowed	winter	rough	yellow	hulled	
+29	Near East	vulgare	HOR_3474	HOR_3474		BRIDGE_HOR_3474	cultivated	landrace	blue	RUS			orange	0.498117	pop7	6-rowed	winter	rough	black	hulled	
+44	Diverse	vulgare	HOR_495	HOR_495		BRIDGE_HOR_495	cultivated	landrace	blue	TUR			darkred	0.870717		6-rowed	spring	rough	yellow	hulled	
+40	Diverse	vulgare	HOR_6220	HOR_6220		BRIDGE_HOR_6220	cultivated	landrace	blue	ETH			cyan	0.999885		labile	spring	rough	yellow	hulled	
+37	Diverse	vulgare	HOR_7172	HOR_7172		BRIDGE_HOR_7172	cultivated	landrace	blue	NPL			darkblue	0.900005		6-rowed	spring	rough	yellow	naked	
+28	Near East	vulgare	HOR_7385	HOR_7385		BRIDGE_HOR_7385	cultivated	landrace	blue	CZE	49.42972	18.21917	orange	0.44222	pop5	2-rowed	spring				Moravian landrace collected by IPK in 1974, but clusters with Near Eastern barleys (there are several such accessions)
+13	pangenome_V1	vulgare	HOR_7552	HOR_7552		BRIDGE_HOR_7552	cultivated	landrace	blue	PAK	36.5	74.95	darkblue	0.99989		6-rowed	spring	rough	yellow	naked	
+36	Diverse	vulgare	HOR_8117	HOR_8117		BRIDGE_HOR_8117	cultivated	landrace	blue	TUR			darkgreen	0.779343		2-rowed	spring	smooth	yellow	hulled	
+14	pangenome_V1	vulgare	HOR_8148	HOR_8148		BRIDGE_HOR_8148	cultivated	landrace	blue	TUR			green	0.509645		2-rowed	spring	smooth	yellow	hulled	
+15	pangenome_V1	vulgare	HOR_9043	HOR_9043		BRIDGE_HOR_9043	cultivated	landrace	blue	ETH			mediumturquoise	0.99989		6-rowed	spring	rough	yellow	naked	
+32	Near East	vulgare	HOR_9972	HOR_9972		BRIDGE_HOR_9972	cultivated	landrace	blue	PAK			orange	0.282628	pop8	6-rowed	spring	rough	yellow	hulled	
+16	pangenome_V1	vulgare	ZDM01467	ZDM01467	dulihuang	Chinese_Genebank_ZDM01467	cultivated	landrace	blue	CHN			darkblue	0.848108		6-rowed	spring				
+17	pangenome_V1	vulgare	ZDM02064	ZDM02064	ciba damai	Chinese_Genebank_ZDM02064	cultivated	landrace	blue	CHN			blue	0.999889		6-rowed	spring				
+20	pangenome_V1	spontaneum	FT11	B1K-04-12	B1K-04-12	FT11	wild	wild	green	ISR	31.83473	35.30479				2-rowed	facultative				
+48	wild barley 	spontaneum	FT144	B1K-33-13	B1K-33-13		wild	wild	green	ISR	30.57176	34.67957	pop1			2-rowed	facultative			hulled	
+54	wild barley 	spontaneum	FT262	HID84	HID84, IG 116122		wild	wild	green	TUR	36.7808333333333	37.2833333333333	pop5			2-rowed	winter			hulled	
+50	wild barley 	spontaneum	FT286	HID144	HID144		wild	wild	green	IRN	30.06666667	50.83333333	pop2			2-rowed	facultative			hulled	
+58	wild barley 	spontaneum	FT333	HID251	HID251, IG 40142, PI401370		wild	wild	green	IRN	35.983	59.483	pop7			2-rowed	winter			hulled	
+52	wild barley 	spontaneum	FT628	HID112XXI	HID112XXI, IG 40082		wild	wild	green	SYR	32.5963888888889	36.3788888888889	pop3			2-rowed	facultative			hulled	
+67	wild barley 	spontaneum	FT67	B1K-17-07	B1K-17-07		wild	wild	green	ISR	31.53728	34.89036	pop1				facultative				
+57	wild barley 	spontaneum	FT880	F2327	F2327		wild	wild	green	IRN	35.7	51.41666667	pop6			2-rowed				hulled	
+69	Thomas Schmutzer	spontaneum	HID101	HID101	FT270, 181247, IG 39856 (ICARDA)		wild	wild	green	SYR	33.6541666666667	36.8361111111111				2-rowed				hulled	
+70	Thomas Schmutzer	spontaneum	HID249	HID249	FT331, PI401368 (USDA), IG 40140 (ICARDA)		wild	wild	green	IRN	33.23333333	48.56666667				2-rowed	winter			hulled	
+71	Thomas Schmutzer	spontaneum	HID357	HID357	FT375		wild	wild	green	TUR	37.78655556	39.74801944				2-rowed	winter			hulled	
+68	Thomas Schmutzer	spontaneum	HID55	HID055	FT250, PI 245741 (USDA), 180065, IG 38674 (ICARDA)		wild	wild	green	TUR	36.85	40.03333333				2-rowed	facultative			hulled	
+49	wild barley 	spontaneum	HOR_12541	HOR_12541			wild	wild	green				pop1			2-rowed				hulled	
+56	wild barley 	spontaneum	WBDC078	WBDC078			wild	wild	green	SYR	36.77	40.86	pop6			2-rowed				hulled	
+47	wild barley 	spontaneum	WBDC103	WBDC103			wild	wild	green	JOR	30.2	35.47	outlier2			2-rowed				hulled	
+53	wild barley 	spontaneum	WBDC133	WBDC133			wild	wild	green	LEB	33.62	35.82	pop4			2-rowed				hulled	
+46	wild barley 	spontaneum	WBDC184	WBDC184			wild	wild	green	LBY	32.37	21.17	outlier1			2-rowed				hulled	
+55	wild barley 	spontaneum	WBDC199	WBDC199			wild	wild	green	SYR	34.91	36.64	pop5			2-rowed				hulled	
+59	wild barley 	spontaneum	WBDC207	WBDC207			wild	wild	green	UZB	40.34	71.18	pop7			2-rowed				hulled	
+51	wild barley 	spontaneum	WBDC237	WBDC237			wild	wild	green	JOR	31.53	35.62	pop3			2-rowed				hulled	
+65	wild barley 	spontaneum	WBDC348	WBDC348			wild	wild	green	ISR	35	32.44	pop1								
+66	wild barley 	spontaneum	WBDC349	WBDC349			wild	wild	green	ISR	35.14	32.14	pop1								
