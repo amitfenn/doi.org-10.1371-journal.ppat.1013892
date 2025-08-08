@@ -1,0 +1,16 @@
+ID	Description	Count	pvalue	p.adjust
+12.3.5.1.9.1	Cell division.meiotic recombination.meiotic crossover.class-I/ZMM crossover pathway.PCH2-COMET regulatory module.pachytene checkpoint protein *(PCH2/CRC1)	6	1.21e-11	7.01e-10
+12.1.1.1.6	Cell division.DNA replication.preinitiation.Origin Recognition Complex (ORC).component *(ORC6)	6	3.30e-10	9.56e-09
+8.4.1.2	Secondary metabolism.alkaloid biosynthesis.lysine-derived alkaloid biosynthesis.class-zeta copper-dependent amine oxidase	6	2.41e-09	4.66e-08
+19.3.7.2	Protein homeostasis.proteolysis.protease inhibitor activities.Kunitz protease inhibitor	10	3.25e-08	4.69e-07
+11.2.7	Chromatin organisation.histone chaperone activities.histone chaperone *(NRP)	5	4.32e-08	4.69e-07
+50.3.6	Enzyme classification.EC_3 hydrolases.EC_3-6 hydrolase acting on acid anhydride	11	4.85e-08	4.69e-07
+18.14.2.10	Protein.mod.protein folding.FKBP-type chaperone activities.peptidyl-prolyl cis-trans isomerase *(FKBP43/53)	5	9.60e-08	7.95e-07
+17.6.2.2.12	Protein.synth.organellar translation machinery.plastidial ribosome biogenesis.large ribosomal subunit proteome.component *(uL14c)	5	5.81e-07	4.21e-06
+16.5.2.2	RNA homeostasis.mRNA silencing.transacting siRNA pathway.siRNA polymerase *(RDR1)	3	3.50e-06	1.86e-05
+19.2.2.4.1	Protein homeostasis.ubiquitin-proteasome system.ubiquitin-fold protein conjugation.HUB conjugation.HUB ubiquitin-fold protein	3	3.50e-06	1.86e-05
+14.7.1.1.1	RNA biosynthesis.organellar gene expression machinery.plastid-encoded RNA polymerase (PEP) complex.core components.core component *(RpoA)	4	3.54e-06	1.86e-05
+17.1.3.1.30	Protein.synth.ribosome biogenesis.small ribosomal subunit (SSU).SSU proteome.component *(eS28)	3	3.42e-05	1.66e-04
+2.4.6.2.2	Cellular respiration.oxidative phosphorylation.ATP synthase complex.peripheral MF1 subcomplex.subunit beta	2	6.86e-04	3.06e-03
+24.1.2.1.1	Solute transport.primary active transport.P-type ATPase superfamily.group-P1 ATPase activities.P1B-type heavy metal cation-transporting ATPase *(HMA)	3	8.94e-04	3.71e-03
+15.1.6.7	RNA processing.spliceosome-mediated pre-mRNA splicing.spliceosome-associated non-snRNP factor activities.RNA splicing factor *(NSR)	2	1.36e-03	4.93e-03

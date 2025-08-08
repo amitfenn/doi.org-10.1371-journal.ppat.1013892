@@ -1,0 +1,13 @@
+ID,Description,Count,p.adjust,node_size,node_color
+19.1.5.2.3.4,Protein homeostasis.protein quality control.cytosolic  Hsp70 chaperone system.Hsp40 ATPase-stimulating co-chaperone activities.DnaJ type-III molecular co-chaperone activities.molecular co-chaperone *(DjC37),6,1.5691217827086496e-9,6,8.804343348633667
+14.7.1.1.1,RNA biosynthesis.organellar gene expression machinery.plastid-encoded RNA polymerase (PEP) complex.core components.core component *(RpoA),5,1.066998084792532e-8,5,7.971836360111408
+17.6.2.3.11,Protein.synth.organellar translation machinery.plastidial ribosome biogenesis.small ribosomal subunit proteome.component *(uS11c),5,1.066998084792532e-8,5,7.971836360111408
+17.6.2.2.12,Protein.synth.organellar translation machinery.plastidial ribosome biogenesis.large ribosomal subunit proteome.component *(uL14c),5,7.337629181390817e-8,5,7.134444239778899
+17.1.3.1.30,Protein.synth.ribosome biogenesis.small ribosomal subunit (SSU).SSU proteome.component *(eS28),4,1.0115547304451501e-7,4,6.995010614635844
+16.2.3.1.1,RNA homeostasis.mRNA surveillance pathways.No-Go Decay (NGD) pathway.DOM34-HBS1 aberrant mRNA detection complex.component *(DOM34/LML1),3,7.891642335270591e-6,3,5.102832606052673
+14.3.4.5.3.2,RNA biosynthesis.RNA polymerase II-dependent transcription.transcription co-activation.MEDIATOR complex.tail module.component *(MED3/MED27),2,0.0013154602165803841,2,2.8809222817332554
+15.1.6.7,RNA processing.spliceosome-mediated pre-mRNA splicing.spliceosome-associated non-snRNP factor activities.RNA splicing factor *(NSR),2,0.0013154602165803841,2,2.8809222817332554
+19.2.2.12.3.3.45,Protein homeostasis.ubiquitin-proteasome system.ubiquitin-fold protein conjugation.CULLIN-based E3 ubiquitin ligase activities.CUL1-based/SCF E3 ubiquitin ligase complexes.F-BOX regulatory substrate adaptor activities.substrate adaptor *(SKIP35),2,0.0013154602165803841,2,2.8809222817332554
+2.4.6.2.2,Cellular respiration.oxidative phosphorylation.ATP synthase complex.peripheral MF1 subcomplex.subunit beta,2,0.0013154602165803841,2,2.8809222817332554
+18.14.2.10,Protein.mod.protein folding.FKBP-type chaperone activities.peptidyl-prolyl cis-trans isomerase *(FKBP43/53),2,0.0036020756357899057,2,2.443447172176864
+23.5.2.1.3,Protein translocation.nucleus.nucleocytoplasmic transport.nuclear transport receptor activities.import karyopherin *(IMB3),2,0.0036020756357899057,2,2.443447172176864

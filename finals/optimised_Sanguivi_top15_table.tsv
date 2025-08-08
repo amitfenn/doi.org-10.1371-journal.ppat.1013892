@@ -1,0 +1,16 @@
+ID	Description	Count	pvalue	p.adjust
+19.1.5.2.3.4	Protein homeostasis.protein quality control.cytosolic  Hsp70 chaperone system.Hsp40 ATPase-stimulating co-chaperone activities.DnaJ type-III molecular co-chaperone activities.molecular co-chaperone *(DjC37)	6	4.13e-11	1.57e-09
+14.7.1.1.1	RNA biosynthesis.organellar gene expression machinery.plastid-encoded RNA polymerase (PEP) complex.core components.core component *(RpoA)	5	8.42e-10	1.07e-08
+17.6.2.3.11	Protein.synth.organellar translation machinery.plastidial ribosome biogenesis.small ribosomal subunit proteome.component *(uS11c)	5	8.42e-10	1.07e-08
+17.6.2.2.12	Protein.synth.organellar translation machinery.plastidial ribosome biogenesis.large ribosomal subunit proteome.component *(uL14c)	5	7.72e-09	7.34e-08
+17.1.3.1.30	Protein.synth.ribosome biogenesis.small ribosomal subunit (SSU).SSU proteome.component *(eS28)	4	1.33e-08	1.01e-07
+16.2.3.1.1	RNA homeostasis.mRNA surveillance pathways.No-Go Decay (NGD) pathway.DOM34-HBS1 aberrant mRNA detection complex.component *(DOM34/LML1)	3	1.25e-06	7.89e-06
+14.3.4.5.3.2	RNA biosynthesis.RNA polymerase II-dependent transcription.transcription co-activation.MEDIATOR complex.tail module.component *(MED3/MED27)	2	3.46e-04	1.32e-03
+15.1.6.7	RNA processing.spliceosome-mediated pre-mRNA splicing.spliceosome-associated non-snRNP factor activities.RNA splicing factor *(NSR)	2	3.46e-04	1.32e-03
+19.2.2.12.3.3.45	Protein homeostasis.ubiquitin-proteasome system.ubiquitin-fold protein conjugation.CULLIN-based E3 ubiquitin ligase activities.CUL1-based/SCF E3 ubiquitin ligase complexes.F-BOX regulatory substrate adaptor activities.substrate adaptor *(SKIP35)	2	3.46e-04	1.32e-03
+2.4.6.2.2	Cellular respiration.oxidative phosphorylation.ATP synthase complex.peripheral MF1 subcomplex.subunit beta	2	3.46e-04	1.32e-03
+18.14.2.10	Protein.mod.protein folding.FKBP-type chaperone activities.peptidyl-prolyl cis-trans isomerase *(FKBP43/53)	2	1.14e-03	3.60e-03
+23.5.2.1.3	Protein translocation.nucleus.nucleocytoplasmic transport.nuclear transport receptor activities.import karyopherin *(IMB3)	2	1.14e-03	3.60e-03
+24.1.2.1.1	Solute transport.primary active transport.P-type ATPase superfamily.group-P1 ATPase activities.P1B-type heavy metal cation-transporting ATPase *(HMA)	2	2.35e-03	6.88e-03
+23.1.3.4.2	Protein translocation.chloroplast.inner envelope TIC translocation system.AAA-ATPase motor complex.regulatory component *(YCF2)	3	7.95e-03	2.16e-02
+50.1.2	Enzyme classification.EC_1 oxidoreductases.EC_1-2 oxidoreductase acting on aldehyde or oxo group of donor	2	3.19e-02	6.41e-02

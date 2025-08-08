@@ -1,0 +1,16 @@
+ID	Description	Count	pvalue	p.adjust
+2.4.4.2.3.2	Cellular respiration.oxidative phosphorylation.cytochrome c hemoprotein activity.CCM cytochrome c maturation system (system I).Ccm heme lyase module.component *(CcmFn)	12	3.85e-15	3.93e-13
+2.4.1.2.2	Cellular respiration.oxidative phosphorylation.NADH dehydrogenase complex.module Q (electron output).component *(NQO5/ND9)	12	2.57e-12	1.31e-10
+2.4.3.2	Cellular respiration.oxidative phosphorylation.cytochrome c reductase complex.apocytochrome b component	8	4.30e-09	1.46e-07
+19.2.4.1.1.1	Protein homeostasis.ubiquitin-proteasome system.membrane-associated protein degradation.CDC48-NPL4-UFD1 chaperone complex.CDC48 platform chaperone activities.ATP-dependent chaperone *(CDC48a)	7	1.82e-08	4.65e-07
+5.1.7.2.1	Lipid metabolism.fatty acid metabolism.fatty acid desaturation.first desaturation.delta-9 stearoyl-ACP desaturase *(AAD)	8	4.52e-08	9.22e-07
+17.6.2.3.14	Protein.synth.organellar translation machinery.plastidial ribosome biogenesis.small ribosomal subunit proteome.component *(uS14c)	5	6.17e-06	1.05e-04
+2.4.1.3.3	Cellular respiration.oxidative phosphorylation.NADH dehydrogenase complex.module P (proton translocation).component *(ND3/NQO7)	6	7.91e-06	1.15e-04
+19.2.2.12.3.2	Protein homeostasis.ubiquitin-proteasome system.ubiquitin-fold protein conjugation.CULLIN-based E3 ubiquitin ligase activities.CUL1-based/SCF E3 ubiquitin ligase complexes.linker component *(ASK1/2/3)	8	2.71e-04	3.46e-03
+17.6.1.3.6	Protein.synth.organellar translation machinery.mitochondrial ribosome biogenesis.small ribosomal subunit proteome.component *(uS7m)	4	5.17e-04	5.28e-03
+2.4.6.1.3	Cellular respiration.oxidative phosphorylation.ATP synthase complex.membrane MF0 subcomplex.subunit c	4	5.17e-04	5.28e-03
+10.11.1.13.1	Phytohormone action.signalling peptides.NCRP (non-cysteine-rich-peptide) category.CAPE-peptide activity.CAPE precursor polypeptide	6	1.53e-03	1.42e-02
+18.4.1.24	Protein.mod.phosphorylation.TKL protein kinase activities.WAK/WAKL protein kinase	10	2.68e-03	2.28e-02
+8.1.4.3	Secondary metabolism.terpenoid biosynthesis.terpene biosynthesis.triterpenoid synthase	3	2.99e-03	2.35e-02
+24.2.2.16	Solute transport.carrier-mediated transport.MFS-type transporter superfamily.phosphate transporter *(PHT1)	3	6.66e-03	4.53e-02
+25.3.2.1	Nutrient uptake.phosphorus assimilation.phosphate uptake.phosphate transporter *(PHT1)	3	6.66e-03	4.53e-02

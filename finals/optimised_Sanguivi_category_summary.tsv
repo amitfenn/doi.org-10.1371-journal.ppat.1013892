@@ -1,0 +1,33 @@
+top_category	category_name	total_proteins	input_proteins	percentage
+35	not assigned	13928	197	1.41
+17	Protein biosynthesis	606	18	2.97
+50	Enzyme classification	2956	16	0.54
+19	Protein homeostasis	967	11	1.14
+14	RNA biosynthesis	1418	8	0.56
+18	Protein modification	871	5	0.57
+23	Protein translocation	195	5	2.56
+16	RNA homeostasis	221	4	1.81
+24	Solute transport	817	3	0.37
+2	Cellular respiration	171	3	1.75
+15	RNA processing	394	2	0.51
+20	Cytoskeleton organisation	231	2	0.87
+10	Phytohormone action	503	1	0.2
+12	Cell division	375	1	0.27
+11	Chromatin organisation	369	1	0.27
+1	Photosynthesis	333	1	0.3
+3	Carbohydrate metabolism	169	1	0.59
+4	Amino acid metabolism	168	1	0.6
+9	Redox homeostasis	147	1	0.68
+8	Secondary metabolism	138	1	0.72
+21	Cell wall organisation	453	0	0
+22	Vesicle trafficking	408	0	0
+27	Multi-process regulation	403	0	0
+5	Lipid metabolism	387	0	0
+26	External stimuli response	322	0	0
+29	Plant organogenesis	192	0	0
+7	Coenzyme metabolism	192	0	0
+25	Nutrient uptake	171	0	0
+28	Plant reproduction	104	0	0
+13	DNA damage response	82	0	0
+6	Nucleotide metabolism	75	0	0
+30	Clade-specific metabolism	7	0	0
