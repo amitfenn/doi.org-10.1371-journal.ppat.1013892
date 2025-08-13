@@ -1094,21 +1094,76 @@ def extract_clean_annotation(description):
     return clean_desc
 
 def create_hog_labels(defense_df):
-    """Create clean HOG labels with functional descriptions"""
+    """Create clean HOG labels with functional descriptions using gene name conversion"""
+    import subprocess
+    import tempfile
+    import os
+    
     hog_labels = {}
     
-    # Group by HOG and get best annotation
+    # Step 1: Extract unique gene IDs for conversion
+    unique_gene_ids = defense_df['Gene_ID'].dropna().unique().tolist()
+    print(f"Extracting {len(unique_gene_ids)} unique gene IDs for conversion...")
+    
+    # Step 2: Run R script to convert gene IDs to gene names
+    gene_name_mapping = {}
+    if len(unique_gene_ids) > 0:
+        try:
+            # Create temporary input file
+            with tempfile.NamedTemporaryFile(mode='w', suffix='.txt', delete=False) as temp_input:
+                temp_input.write('\n'.join(unique_gene_ids))
+                temp_input_path = temp_input.name
+            
+            # Create temporary output file path
+            temp_output_path = temp_input_path.replace('.txt', '_results.csv')
+            
+            # Run R script
+            r_script_path = "/dss/dsshome1/04/ge46ban4/scripts/OrthofinderRun_PanSolanum/gene_name_converter.R"
+            cmd = ["Rscript", r_script_path, temp_input_path, temp_output_path]
+            
+            print("Running R script for gene name conversion...")
+            result = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
+            
+            if result.returncode == 0 and os.path.exists(temp_output_path):
+                # Read conversion results
+                conversion_df = pd.read_csv(temp_output_path)
+                gene_name_mapping = dict(zip(conversion_df['gene_id'], conversion_df['gene_name']))
+                print(f"Successfully converted {len(gene_name_mapping)} gene names")
+            else:
+                print(f"R script failed: {result.stderr}")
+                
+            # Clean up temporary files
+            for temp_file in [temp_input_path, temp_output_path]:
+                if os.path.exists(temp_file):
+                    os.unlink(temp_file)
+                    
+        except Exception as e:
+            print(f"Gene name conversion failed: {e}")
+            print("Falling back to original descriptions...")
+    
+    # Step 3: Create HOG labels using converted gene names
     for hog in defense_df['HOG'].unique():
         hog_data = defense_df[defense_df['HOG'] == hog]
         
         # Get the annotation with highest match count
         best_row = hog_data.loc[hog_data['Match_Count'].idxmax()]
         
-        clean_desc = extract_clean_annotation(best_row['Description'])
-        defense_cats = best_row['Defense_Categories'].split('|')[0].split('(')[0] if pd.notna(best_row['Defense_Categories']) else 'Defense'
+        # Try to get converted gene name first
+        gene_id = best_row['Gene_ID']
+        converted_name = gene_name_mapping.get(gene_id)
         
-        hog_labels[hog] = f"{hog} | {clean_desc} ({defense_cats})"
+        if converted_name and converted_name != "No name found" and converted_name != gene_id:
+            # Use converted gene name
+            defense_cats = best_row['Defense_Categories'].split('|')[0].split('(')[0] if pd.notna(best_row['Defense_Categories']) else 'Defense'
+            hog_labels[hog] = f"{hog} | {converted_name} ({defense_cats})"
+            print(f"Converted: {gene_id} → {converted_name}")
+        else:
+            # Fall back to original description
+            clean_desc = extract_clean_annotation(best_row['Description'])
+            defense_cats = best_row['Defense_Categories'].split('|')[0].split('(')[0] if pd.notna(best_row['Defense_Categories']) else 'Defense'
+            hog_labels[hog] = f"{hog} | {clean_desc} ({defense_cats})"
     
+    print(f"Created {len(hog_labels)} HOG labels")
     return hog_labels
 
 def create_defense_heatmap(defense_df, cnv_data, species_groups):
@@ -1266,12 +1321,12 @@ def plot_defense_heatmap(count_df_final, species_ordered, hog_labels, wild_speci
     }
     
     # Save complete data as pickle
-    complete_pickle_path = os.path.join(output_dir, "complete_heatmap_data.pkl")
+    complete_pickle_path = os.path.join(output_dir, "complete_heatmap_barley_data.pkl")
     with open(complete_pickle_path, 'wb') as f:
         pickle.dump(complete_plot_data, f)
     
     # Save as CSV for manual inspection
-    csv_path = os.path.join(output_dir, "heatmap_matrix_data.csv") 
+    csv_path = os.path.join(output_dir, "heatmap_barley_matrix_data.csv") 
     count_df_final.to_csv(csv_path)
     
     print(f"Complete plot data saved: {complete_pickle_path}")
@@ -1400,13 +1455,13 @@ def run_barley_defense_analysis():
     
     # Save defense gene results
     print("10. Saving results...")
-    defense_output_file = os.path.join(RESULTS_DIR, "barley_defense_genes_comprehensive1.csv")
+    defense_output_file = os.path.join(RESULTS_DIR, "barley_defense_genes_comprehensive2.csv")
     defense_hogs_df.to_csv(defense_output_file, index=False)
     print(f"Defense gene list saved to: {defense_output_file}")
     
     # Save annotations summary
     if len(defense_annotations) > 0:
-        annot_output_file = os.path.join(RESULTS_DIR, "barley_defense_annotations_raw1.csv")
+        annot_output_file = os.path.join(RESULTS_DIR, "barley_defense_annotations_raw2.csv")
         defense_annotations.to_csv(annot_output_file, index=False)
         print(f"Raw defense annotations saved to: {annot_output_file}")
     
