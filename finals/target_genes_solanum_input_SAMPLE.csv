@@ -1,0 +1,6 @@
+Arabidopsis_GENE_ID,N2_HOGID,Label,Notes
+AT1G12345,,Target Gene 1,
+,N2.HOG0000786,Target Gene 2,
+AT2G67890,N2.HOG0001234,Target Gene 3,
+AT3G11111,,Target Gene 4,
+,N2.HOG0002345,Target Gene 5,

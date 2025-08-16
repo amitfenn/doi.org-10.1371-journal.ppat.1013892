@@ -1,0 +1,15 @@
+Arabidopsis_GENE_ID,N2_HOGID,Label,Notes
+,N2.HOG0019598,KETCH1 (Karyopherin enabling transport of cytoplasmic HYL1),Wild-enriched (FC:2.37). No Arabidopsis genes found.
+,N2.HOG0023501,S-locus lectin receptor-like kinase (RLK) protein,Wild-enriched (FC:1.57). No Arabidopsis genes found.
+,N2.HOG0024217,LRR-RLK malectin-like domain 1 (LMK1),Wild-enriched (FC:1.57). No Arabidopsis genes found.
+AT4G27290.1,N2.HOG0005489,S-locus lectin receptor-like kinase (RLK) protein,Wild-enriched (FC:1.88). Found via reverse gene tracing.
+,N2.HOG0000468,Leucine-rich repeat protein kinase family protein (LRR-PK),Wild-enriched (FC:2.28). No Arabidopsis genes found.
+,N2.HOG0040321,RLP54 (Receptor-like protein 54),Wild-enriched (FC:2.74). No Arabidopsis genes found.
+AT5G66430.1,N2.HOG0018366,BSMT1 (Benzoic acid/salicylic acid methyltransferase 1),Wild-enriched (FC:2.00). Found via reverse gene tracing.
+,N2.HOG0040567,RLP52 (Receptor-like protein 52),Wild-enriched (FC:2.40). No Arabidopsis genes found.
+AT5G49780.1,N2.HOG0009863,CARD1 / HPCA1 – LRR-RLK,Wild-enriched (FC:13.56). Found via reverse gene tracing.
+,N2.HOG0041630,LRR protein kinase family protein,Wild-enriched (FC:4.27). No Arabidopsis genes found.
+AT5G17680.1,N2.HOG0000549,TIR-NBS-LRR disease resistance protein,Wild-enriched (FC:6.79). Found via reverse gene tracing.
+,N2.HOG0049413,RLP33 (Receptor-like protein 33),Wild-enriched (FC:6.79). No Arabidopsis genes found.
+AT4G27290,N2.HOG0005489,,Wild-enriched (FC:1.88). Found via gene tracing (43 hits).
+AT5G17680,N2.HOG0000549,,Wild-enriched (FC:6.79). Found via gene tracing (5 hits).
