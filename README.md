@@ -58,7 +58,7 @@ Analysis workflows are documented in Jupyter notebooks:
 
 ## Figure
 
-![Figure 1](https://gitlab.lrz.de/ge46ban/2025plospathogens-pearl/-/blob/main/finals/Figure1.png?ref_type=heads)
+![finals/Figure 1.png](https://gitlab.lrz.de/ge46ban/2025plospathogens-pearl/-/blob/main/finals/Figure1.png?ref_type=heads)
 
 **Fig. 1. Comparative genomic analysis of defense-related genes in wild and domesticated barley (A) and Solanum (B).** Barley: 76 accessions (23 wild, 53 domesticated). Solanum: 24 species (8 wild, 16 domesticated). Gene copy numbers are shown as heat maps, with color intensity indicating abundance. Wild accessions are shown in green, domesticated in brown. All displayed genes are significantly enriched in wild accessions.
 
