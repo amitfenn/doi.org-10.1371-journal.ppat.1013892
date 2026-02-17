@@ -1071,7 +1071,7 @@ def map_genes_to_hogs(defense_annotations, wild_enriched_results, n0_file):
         print("\nFinal selection (sorted by fold_change):")
         sorted_final = defense_hogs_df.sort_values('fold_change', ascending=False)
         for i, (_, row) in enumerate(sorted_final.head(10).iterrows(), 1):
-            desc = row['Description'][:50] + "..." if len(row['Description']) > 50 else row['Description']
+            desc = row['Description']
             print(f"  {i}. {row['HOG']} (FC: {row['fold_change']:.2f}) - {desc}")
     
     return defense_hogs_df
@@ -1087,83 +1087,157 @@ def extract_clean_annotation(description):
     # Remove redundant prefixes
     clean_desc = re.sub(r'^Desc:\s*', '', clean_desc)
     
-    # Truncate if too long
-    if len(clean_desc) > MAX_DESCRIPTION_LENGTH:
-        clean_desc = clean_desc[:MAX_DESCRIPTION_LENGTH-3] + "..."
-    
     return clean_desc
 
 def create_hog_labels(defense_df):
-    """Create clean HOG labels with functional descriptions using gene name conversion"""
+    """Create clean HOG labels prioritizing gene names > AT IDs > barley IDs"""
     import subprocess
     import tempfile
     import os
+    import re
     
     hog_labels = {}
     
     # Step 1: Extract unique gene IDs for conversion
     unique_gene_ids = defense_df['Gene_ID'].dropna().unique().tolist()
-    print(f"Extracting {len(unique_gene_ids)} unique gene IDs for conversion...")
+    print(f"Extracting {len(unique_gene_ids)} unique gene IDs for label conversion...")
     
-    # Step 2: Run R script to convert gene IDs to gene names
+    # Step 2: Handle R script conversion (only for Arabidopsis genes)
     gene_name_mapping = {}
     if len(unique_gene_ids) > 0:
-        try:
-            # Create temporary input file
-            with tempfile.NamedTemporaryFile(mode='w', suffix='.txt', delete=False) as temp_input:
-                temp_input.write('\n'.join(unique_gene_ids))
-                temp_input_path = temp_input.name
-            
-            # Create temporary output file path
-            temp_output_path = temp_input_path.replace('.txt', '_results.csv')
-            
-            # Run R script
-            r_script_path = "/dss/dsshome1/04/ge46ban4/scripts/OrthofinderRun_PanSolanum/gene_name_converter.R"
-            cmd = ["Rscript", r_script_path, temp_input_path, temp_output_path]
-            
-            print("Running R script for gene name conversion...")
-            result = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
-            
-            if result.returncode == 0 and os.path.exists(temp_output_path):
-                # Read conversion results
-                conversion_df = pd.read_csv(temp_output_path)
-                gene_name_mapping = dict(zip(conversion_df['gene_id'], conversion_df['gene_name']))
-                print(f"Successfully converted {len(gene_name_mapping)} gene names")
-            else:
-                print(f"R script failed: {result.stderr}")
+        # Check if these are barley genes (skip R conversion for barley)
+        has_barley_genes = any(gene_id.startswith('HORVU') for gene_id in unique_gene_ids)
+        has_arabidopsis_genes = any(gene_id.startswith('AT') for gene_id in unique_gene_ids)
+        
+        if has_barley_genes:
+            print(f"Detected barley gene IDs (HORVU.*) - skipping R conversion for {len(unique_gene_ids)} genes")
+            gene_name_mapping = {}
+        elif has_arabidopsis_genes:
+            try:
+                # Create temporary input file
+                with tempfile.NamedTemporaryFile(mode='w', suffix='.txt', delete=False) as temp_input:
+                    temp_input.write('\n'.join(unique_gene_ids))
+                    temp_input_path = temp_input.name
                 
-            # Clean up temporary files
-            for temp_file in [temp_input_path, temp_output_path]:
-                if os.path.exists(temp_file):
-                    os.unlink(temp_file)
+                # Create temporary output file path
+                temp_output_path = temp_input_path.replace('.txt', '_results.csv')
+                
+                # Run R script
+                r_script_path = "/dss/dsshome1/04/ge46ban4/scripts/OrthofinderRun_PanSolanum/gene_name_converter_arabidopsis_n_barley.R"
+                cmd = ["/dss/dsshome1/04/ge46ban4/miniconda3/envs/Renv/bin/Rscript", r_script_path, temp_input_path, temp_output_path]
+                
+                print("Running R script for gene name conversion...")
+                result = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
+                
+                if result.returncode == 0 and os.path.exists(temp_output_path):
+                    # Read conversion results
+                    conversion_df = pd.read_csv(temp_output_path)
+                    gene_name_mapping = dict(zip(conversion_df['gene_id'], conversion_df['gene_name']))
+                    print(f"Successfully converted {len(gene_name_mapping)} gene names via R script")
+                else:
+                    print(f"R script failed: {result.stderr}")
+                    gene_name_mapping = {}
                     
-        except Exception as e:
-            print(f"Gene name conversion failed: {e}")
-            print("Falling back to original descriptions...")
+                # Clean up temporary files
+                for temp_file in [temp_input_path, temp_output_path]:
+                    if os.path.exists(temp_file):
+                        os.unlink(temp_file)
+                        
+            except Exception as e:
+                print(f"Gene name conversion failed: {e}")
+                print("Falling back to description parsing...")
+                gene_name_mapping = {}
+        else:
+            print("No recognized gene ID format (AT* or HORVU*) - skipping conversion")
+            gene_name_mapping = {}
     
-    # Step 3: Create HOG labels using converted gene names
+    # Step 3: Helper function to extract gene names from descriptions
+    def extract_gene_name_from_description(description):
+        """Extract clean gene names from functional descriptions"""
+        if pd.isna(description):
+            return None
+            
+        desc = str(description).lower()
+        
+        # Pattern 1: "Disease resistance protein [GENE_NAME]"
+        match = re.search(r'disease resistance protein (\w+)', desc)
+        if match:
+            return match.group(1).upper()
+        
+        # Pattern 2: "protein [GENE_NAME]" (general)
+        match = re.search(r'protein (\w{2,8})(?:\s|$|\|)', desc)
+        if match and not match.group(1) in ['like', 'family', 'domain']:
+            return match.group(1).upper()
+            
+        # Pattern 3: "transcription factor [GENE_NAME]"
+        match = re.search(r'transcription factor (\w+)', desc)
+        if match:
+            return match.group(1).upper()
+            
+        # Pattern 4: "[GENE_NAME] receptor" or "receptor [GENE_NAME]"
+        match = re.search(r'(?:(\w+) receptor|receptor[- ]like .*?(\w+))', desc)
+        if match:
+            name = match.group(1) or match.group(2)
+            if name and len(name) >= 3 and name not in ['like', 'serine', 'kinase']:
+                return name.upper()
+        
+        return None
+    
+    # Step 4: Create clean, hierarchical labels
+    conversion_stats = {'r_script': 0, 'description': 0, 'at_id': 0, 'barley_id': 0}
+    
     for hog in defense_df['HOG'].unique():
         hog_data = defense_df[defense_df['HOG'] == hog]
-        
-        # Get the annotation with highest match count
         best_row = hog_data.loc[hog_data['Match_Count'].idxmax()]
-        
-        # Try to get converted gene name first
         gene_id = best_row['Gene_ID']
-        converted_name = gene_name_mapping.get(gene_id)
         
-        if converted_name and converted_name != "No name found" and converted_name != gene_id:
-            # Use converted gene name
-            defense_cats = best_row['Defense_Categories'].split('|')[0].split('(')[0] if pd.notna(best_row['Defense_Categories']) else 'Defense'
-            hog_labels[hog] = f"{hog} | {converted_name} ({defense_cats})"
-            print(f"Converted: {gene_id} → {converted_name}")
-        else:
-            # Fall back to original description
-            clean_desc = extract_clean_annotation(best_row['Description'])
-            defense_cats = best_row['Defense_Categories'].split('|')[0].split('(')[0] if pd.notna(best_row['Defense_Categories']) else 'Defense'
-            hog_labels[hog] = f"{hog} | {clean_desc} ({defense_cats})"
+        label = None
+        
+        # Priority 1: R script converted gene name
+        if gene_id in gene_name_mapping:
+            converted_name = gene_name_mapping[gene_id]
+            if converted_name and converted_name != "No name found" and converted_name != gene_id:
+                label = converted_name
+                conversion_stats['r_script'] += 1
+                print(f"✓ R script: {gene_id} → {label}")
+        
+        # Priority 2: Extract gene name from description
+        if not label:
+            extracted_name = extract_gene_name_from_description(best_row['Description'])
+            if extracted_name:
+                label = extracted_name
+                conversion_stats['description'] += 1
+                print(f"✓ Description: {gene_id} → {label}")
+        
+        # Priority 3: Use Arabidopsis gene ID if present
+        if not label and pd.notna(gene_id) and str(gene_id).startswith('AT'):
+            label = str(gene_id)
+            conversion_stats['at_id'] += 1
+            print(f"✓ AT ID: {gene_id}")
+        
+        # Priority 4: Use barley gene ID as fallback
+        if not label and pd.notna(gene_id):
+            # Clean up barley gene ID (remove .1 suffix, shorten if needed)
+            clean_id = str(gene_id).replace('.1', '')
+            label = clean_id
+            conversion_stats['barley_id'] += 1
+            print(f"✓ Barley ID: {clean_id}")
+        
+        # Final fallback
+        if not label:
+            label = hog
+            print(f"⚠️ Fallback to HOG: {hog}")
+        
+        hog_labels[hog] = label
     
-    print(f"Created {len(hog_labels)} HOG labels")
+    # Print conversion summary
+    print(f"\n=== LABEL CONVERSION SUMMARY ===")
+    print(f"R script conversions: {conversion_stats['r_script']}")
+    print(f"Description extractions: {conversion_stats['description']}")
+    print(f"Arabidopsis IDs: {conversion_stats['at_id']}")
+    print(f"Barley IDs: {conversion_stats['barley_id']}")
+    print(f"Total labels created: {len(hog_labels)}")
+    
     return hog_labels
 
 def create_defense_heatmap(defense_df, cnv_data, species_groups):
